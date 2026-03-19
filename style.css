@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #111;
+}
+
+html, body {
+    overflow-x: hidden; 
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+.navbar{
+    position: fixed;         
+    top: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; 
+    padding: 20px 50px;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+ .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px; 
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #111;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #7d828b; 
+}
+
+.ME {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: "BBH Bartle", sans-serif;
+     font-weight: 200;
+     font-style:normal;
+
+    padding: 0 30px;
+    opacity: 0;
+    transform: translateY(0px);
+    transition: all 3s ease-out;
+    background: linear-gradient(135deg, #414142, #777d85);
+    color: rgb(19, 16, 16);
+}
+
+.ME.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ME h1 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.ME p {
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+
+.about {
+    display: flex;
+    gap: 50px;
+    padding: 100px 60px;
+    background: linear-gradient(135deg, #414142, #777d85);
+    color: #111;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 2s ease-out;
+}
+
+.about.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+.about-left h2{
+    font-family:"BBH Bartle", sans-serif ;
+    font-size: 5.5rem;
+    line-height: 50px;
+}
+
+.about-right{
+    padding-top: 270px;
+    font-size: x-large;
+    min-width: 600px;
+}
+
+.skills {
+    display: flex;
+    gap: 60px;              
+    padding: 100px 80px;       
+    background: linear-gradient(135deg, #3b3b3b, #828891);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.skills.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.skill-left h2 {
+    font-family: "BBH Bartle", sans-serif;
+    font-size: 2.5rem;
+    line-height: 2;
+
+}
+
+
+.skills-right {
+    width: 100%;
+    align-content: center;
+    max-width: 1000px;
+    font-size: 1.5rem;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+
+.progress-bar {
+    background: #ddd;
+    height: 10px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    background: #111;
+    border-radius: 5px;
+    transition: width 2s ease-in-out;
+}
+.project-card {
+    background-color: rgb(156, 152, 172);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    opacity: 0;               
+    transform: translateY(50px);  
+    transition: all 0.4s ease-out;
+}
+
+.project-card.show {
+    opacity: 1;
+    transform: translateY(0); 
+}
+
+.project-card a{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-card button{
+    margin-top: 10px;
+}
+
+
+.projects{
+    padding: 100px 60px;
+    background: linear-gradient(135deg, #373738, #67686e);
+    
+    transform: translateY(0);
+    transition: all 2s ease-out;
+    
+}
+
+.projects h2, .projects h3{
+    font-family:"BBH Bartle", sans-serif ;
+}
+
+.contact {
+    padding: 60px 10px;
+     background: linear-gradient(135deg, #353536, #525253);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 1s ease-out;
+    margin-bottom: 0;
+}
+
+.contact.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+form input, form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #1f3b7e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #182848;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .ME h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 50px 30px;
+    }
+}
